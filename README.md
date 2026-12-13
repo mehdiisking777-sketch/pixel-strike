@@ -1,46 +1,44 @@
-# Pixel Strike
+# Pixel Strike v1.0
 
-A compact, one-screen **pixel-art space shooter** built with HTML5 Canvas and the Web Audio API — no dependencies, no build step, no audio files. Survive the waves, clear 5 sectors, and face a boss at the end of each one.
+A compact pixel-art space shooter — single file, no dependencies, no audio assets.
+Everything is synthesized live in the browser.
 
-![license](https://img.shields.io/badge/license-MIT-blue.svg)
+## Music
 
-## Features
+The soundtrack is an original trap-style score generated in code: 808 sub-bass with
+pitch slides, triplet hi-hat rolls, halftime snares and dark detuned stabs in
+minor/phrygian/harmonic modes.
 
-- **5 hand-tuned levels** — Deep Space, Asteroid Belt, Ion Nebula, Alien Hive, Void Core — each with its own look, enemy mix, hazards, and music key/tempo
-- **4 enemy types** — drones, weavers, darts, tanks — plus drifting asteroids in later sectors
-- **A boss every 5th wave** with rotating attack patterns: aimed volleys, fan spreads, radial bullet rings, minion spawns, and spiral barrages
-- **Free 2D movement**, an i-frame **dash**, a **combo score multiplier**, and power-ups (weapon upgrade, shield, extra life)
-- **Retro synth soundtrack + 20+ sound effects** generated live with Web Audio — zero audio files
-- Full pause menu (ESC), New Game+ loop, persistent high score
+**Every level switches to a new track.** Seven distinct themes with their own tempo
+(118–154 BPM), key and drum pattern, plus a separate halftime theme for boss fights.
+Intensity layers add hats, lead lines and sub-drops as you clear waves.
 
-## Controls
+No audio files are included — the whole score is a few hundred lines of maths.
+
+## Controls (v1.0)
 
 | Key | Action |
 |---|---|
-| WASD / Arrow keys | Move (any direction) |
+| A / D or ← / → | Move left and right |
 | Space | Fire |
 | Shift | Dash (briefly invincible) |
+| B | Bomb |
+| C (hold) | Focus / slow-time |
 | ESC / P | Pause menu |
 | M | Mute |
-| Touch / mouse drag | Move + auto-fire (double-tap to dash) |
 
-## Run locally
+**Note:** W and S do not move the ship in this version. Vertical movement is disabled —
+the ship steers horizontally only.
 
-Just open `index.html` in any modern browser — or serve the folder:
+## Play
+
+Open `index.html` in any modern browser, or serve the folder:
 
 ```bash
 python3 -m http.server 8000
 # then visit http://localhost:8000
 ```
 
-## Deploy on GitHub Pages
+## Licence
 
-This repo ships with a GitHub Actions workflow (`.github/workflows/pages.yml`) that publishes the game automatically on every push to `main`. Your live link will be:
-
-```
-https://<your-username>.github.io/<repo-name>/
-```
-
-## License
-
-MIT — see [LICENSE](LICENSE). Fork it, remix it, ship it.
+MIT — see LICENSE.
